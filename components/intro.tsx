@@ -183,9 +183,8 @@ export default function Intro() {
 
         <a
           className="group glass-card glass-card-hover px-7 py-3 flex items-center gap-2 rounded-full outline-none border border-black/5 dark:border-white/10 text-gray-900 dark:text-gray-100 font-semibold"
-          href="https://drive.google.com/file/d/1yjvoqV8JIaXH-1v3fTa0-M18Kt5pg9AG/view?usp=sharing"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/Prashant_Resume.pdf"
+          download="Prashant_Resume.pdf"
         >
           Download CV{" "}
           <HiDownload className="opacity-70 group-hover:translate-y-1 transition" />
