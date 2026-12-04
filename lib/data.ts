@@ -1,7 +1,5 @@
 import React from "react";
-import { LuGraduationCap, LuBrainCircuit, LuCode, LuRocket, LuTerminal, LuShieldAlert, LuUsers, LuGlobe, LuDatabase, LuNetwork } from "react-icons/lu";
-import { FaSchool } from "react-icons/fa";
-import { BiSolidSchool } from "react-icons/bi";
+import { LuGraduationCap, LuBrainCircuit, LuCode, LuRocket, LuTerminal, LuShieldAlert, LuGlobe, LuDatabase, LuNetwork } from "react-icons/lu";
 
 // Assuming you've moved the generated images to public/
 // If not, Next.js will show alt text until they are copied.
@@ -34,11 +32,22 @@ export const links = [
 
 export const experiencesData = [
     {
+        title: "Ezwiiz Frontier Systems — Full Stack Developer",
+        location: "Noida, India",
+        description: [
+            "Developed and maintained EzoHR, a production HRMS platform serving approximately 150 businesses.",
+            "Implemented full-stack features and optimized REST APIs and PostgreSQL queries, improving HR workflow efficiency.",
+            "Added multilingual support, social wall, and task/asset management to broaden HR platform capabilities."
+        ],
+        icon: React.createElement(LuCode),
+        date: "Dec 2025 – Present",
+    },
+    {
         title: "QuadB Technologies — Blockchain Development Intern",
         location: "Remote",
         description: [
-            "Engineered and deployed gas-optimized smart contracts on testnets, reducing transaction fees by 30%.",
-            "Led a 4-person team to conduct extensive security audits, enhancing protocol compliance by 40%."
+            "Restructured and deployed 5+ smart contracts, reducing transaction gas fees by 30%.",
+            "Led a team of 4 developers in 10+ smart-contract audits, improving security compliance by 40%."
         ],
         icon: React.createElement(LuTerminal),
         date: "Feb 2025 – Jun 2025",
@@ -65,29 +74,37 @@ export const experiencesData = [
             "Applied theoretical knowledge to build scalable full-stack applications and intelligent AI models."
         ],
         icon: React.createElement(LuGraduationCap),
-        date: "2021 - 2025",
-    },
-    {
-        title: "President — Crosslinks Club",
-        location: "University Campus",
-        description: [
-            "Directed a technical club of 10+ core members to foster a culture of innovation on campus.",
-            "Successfully managed and executed 4+ major inter-college technical events and hackathons.",
-            "Increased overall club participation and active event attendance by 50%.",
-            "Mentored junior students in core programming concepts and system design."
-        ],
-        icon: React.createElement(LuUsers),
-        date: "Dec 2022 – Aug 2024",
+        date: "Sep 2021 – Jul 2025",
     },
 ] as const;
 
 export const projectsData = [
     {
-        title: "CodeSageAI",
-        category: "AI SaaS",
+        title: "AgentOS",
+        category: "Enterprise Agentic RAG",
         description:
-            "An AI-powered code review and pull request analysis platform. Simulates a senior engineer's review process with an autonomous 8-agent parallel architecture to detect bugs, security vulnerabilities, and performance issues with inline fix suggestions.",
-        tags: ["Next.js", "React", "Tailwind CSS", "TypeScript", "LangGraph", "FastAPI", "PostgreSQL"],
+            "An enterprise Agentic RAG platform built with LangGraph, NeMo Guardrails, and Portkey LLM Gateway. Combines Qdrant Cloud vector search, local FlashRank reranking, Gemini embeddings, Logfire observability, and a RAGAS evaluation suite.",
+        tags: ["Python", "LangGraph", "FastAPI", "Qdrant", "NeMo Guardrails", "FlashRank", "RAGAS"],
+        imageUrl: "/AgentOS.png",
+        githubUrl: "https://github.com/prashant-sagar-shakya/Agent_OS",
+        projectUrl: null,
+    },
+    {
+        title: "Nexora AI MCP",
+        category: "Autonomous AI & MCP",
+        description:
+            "A production-grade Model Context Protocol (MCP) autonomous task workspace featuring a Three.js 3D universe, 3-tier AI failover (Groq → Gemini → Ollama), hybrid Redis caching, live sandboxed web builds, and PostgreSQL chat persistence.",
+        tags: ["TypeScript", "FastMCP", "LangChain", "Three.js", "PostgreSQL", "Redis", "Drizzle ORM"],
+        imageUrl: "/Nexora.jpg",
+        githubUrl: "https://github.com/prashant-sagar-shakya/Nexora_MCP",
+        projectUrl: null,
+    },
+    {
+        title: "CodeSageAI",
+        category: "AI Code Intelligence",
+        description:
+            "A full-stack code intelligence platform built with Next.js, FastAPI, PostgreSQL, and LangGraph for repository analysis and PR reviews. Uses multi-agent workflows for bug detection, security scanning, refactoring, docs, and test creation.",
+        tags: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "LangGraph", "Tailwind CSS"],
         imageUrl: "/CodeSageAI.png",
         githubUrl: "https://github.com/prashant-sagar-shakya/CodeSageAI",
         projectUrl: "https://code-sage-ai-lake.vercel.app/",
@@ -96,8 +113,8 @@ export const projectsData = [
         title: "TutorialHub",
         category: "AI SaaS",
         description:
-            "An innovative AI-powered educational course creator generating detailed chapter contents, automated outlines, quizzes, payment checkouts (Razorpay), and relevant YouTube video integrations using Google Gemini.",
-        tags: ["Next.js", "TypeScript", "Drizzle ORM", "NeonDB", "Gemini AI", "Razorpay", "Clerk"],
+            "An AI-powered course creation platform built with React, Node.js, Clerk, and Gemini AI to generate educational courses, quizzes, and YouTube-integrated video lessons with Razorpay payments and 50+ generated test courses.",
+        tags: ["React", "Next.js", "Node.js", "TypeScript", "Gemini AI", "Razorpay", "Clerk"],
         imageUrl: "/tutorialhub.png",
         githubUrl: "https://github.com/prashant-sagar-shakya/Tutorial-Hub",
         projectUrl: "https://tutorial-hub.vercel.app/",
@@ -166,41 +183,40 @@ export const projectsData = [
 
 export const skillCategories = [
     {
-        title: "AI Engineering",
+        title: "AI & LLM Engineering",
         icon: LuBrainCircuit,
         color: "from-pink-500 to-rose-500",
         skills: [
-            "OpenAI API",
             "LangChain",
             "LangGraph",
-            "Prompt Engineering",
+            "Agentic AI",
+            "Multi-Agent Workflows",
             "RAG",
-            "AI Agents"
+            "Semantic Search",
+            "Vector Databases",
+            "Embeddings",
+            "Prompt Engineering",
+            "LLM Evaluation",
+            "Guardrails",
+            "OpenAI API",
+            "Gemini API",
+            "Groq API",
+            "MCP"
         ]
     },
     {
-        title: "Backend Development",
-        icon: LuTerminal,
-        color: "from-blue-500 to-cyan-500",
-        skills: [
-            "FastAPI",
-            "React.js",
-            "Next.js",
-            "Node.js",
-            "Express.js",
-            "REST APIs"
-        ]
-    },
-    {
-        title: "Frontend Development",
+        title: "Frontend & Backend",
         icon: LuGlobe,
         color: "from-emerald-500 to-teal-500",
         skills: [
             "React.js",
             "Next.js",
-            "HTML5",
-            "CSS3",
-            "Tailwind CSS"
+            "Node.js",
+            "Express.js",
+            "FastAPI",
+            "REST APIs",
+            "Tailwind CSS",
+            "Three.js"
         ]
     },
     {
@@ -216,33 +232,47 @@ export const skillCategories = [
         ]
     },
     {
-        title: "Databases & Tools",
+        title: "Databases & Data Libraries",
         icon: LuDatabase,
         color: "from-indigo-500 to-blue-500",
         skills: [
             "PostgreSQL",
             "MongoDB",
             "MySQL",
-            "Git & GitHub",
-            "GitHub Actions",
-            "Docker",
-            "Postman",
-            "Linux",
-            "VS Code"
+            "Redis",
+            "Database Design",
+            "Query Optimization",
+            "NumPy",
+            "Pandas",
+            "Matplotlib"
         ]
     },
     {
-        title: "Core Concepts",
+        title: "Tools & Platforms",
+        icon: LuTerminal,
+        color: "from-blue-500 to-cyan-500",
+        skills: [
+            "Docker",
+            "Kubernetes",
+            "Linux",
+            "Git",
+            "GitHub Actions",
+            "Qdrant",
+            "Drizzle ORM"
+        ]
+    },
+    {
+        title: "Software Engineering",
         icon: LuNetwork,
         color: "from-orange-500 to-amber-500",
         skills: [
+            "Object-Oriented Programming",
             "Data Structures & Algorithms",
-            "OOP",
-            "DBMS",
-            "Operating Systems",
-            "Computer Networks",
-            "Software Engineering",
-            "System Design"
+            "System Design",
+            "Software Architecture",
+            "SDLC",
+            "Debugging",
+            "Automation"
         ]
     }
 ];

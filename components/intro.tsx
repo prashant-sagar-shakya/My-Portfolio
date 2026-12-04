@@ -11,11 +11,11 @@ import { useSectionInView } from "@/lib/hooks";
 import { useActiveSectionContext } from "@/context/active-section-context";
 
 const roles = [
-  "Building Intelligent AI Systems",
-  "Developing Scalable Backend APIs",
-  "Designing RAG & Agentic Workflows",
-  "Crafting Interactive Frontend UIs",
-  "Solving DSA Problems in C++",
+  "Building Scalable AI Systems",
+  "Architecting Multi-Agent Workflows",
+  "Developing FastAPI & Node.js APIs",
+  "Designing RAG & LLM Applications",
+  "Engineering Full-Stack Products",
 ];
 
 export default function Intro() {
@@ -131,11 +131,11 @@ export default function Intro() {
         </h1>
 
         <p className="text-base sm:text-xl text-gray-600 dark:text-gray-400 font-medium mb-2">
-          AI/ML Engineer{" "}
+          AI Software Engineer{" "}
           <span className="text-gray-300 dark:text-gray-600 mx-1">•</span>{" "}
-          Full-Stack Developer{" "}
+          Python Developer{" "}
           <span className="text-gray-300 dark:text-gray-600 mx-1">•</span>{" "}
-          Competitive Programmer
+          LLM &amp; AI Systems
         </p>
       </motion.div>
 
@@ -183,8 +183,9 @@ export default function Intro() {
 
         <a
           className="group glass-card glass-card-hover px-7 py-3 flex items-center gap-2 rounded-full outline-none border border-black/5 dark:border-white/10 text-gray-900 dark:text-gray-100 font-semibold"
-          href="/Prashant_Resume.pdf"
-          download
+          href="https://drive.google.com/file/d/1yjvoqV8JIaXH-1v3fTa0-M18Kt5pg9AG/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
         >
           Download CV{" "}
           <HiDownload className="opacity-70 group-hover:translate-y-1 transition" />

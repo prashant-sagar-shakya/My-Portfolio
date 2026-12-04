@@ -93,7 +93,7 @@ export default function Projects() {
       <SectionHeading>My Projects</SectionHeading>
       <p className="text-center mb-10 text-gray-600 dark:text-gray-400 max-w-[40rem] mx-auto px-4">
         A curated selection of my technical work, showcasing expertise in <br className="hidden sm:block" />
-        <span className="font-semibold text-gray-800 dark:text-gray-200">Full-Stack Development</span>.
+        <span className="font-semibold text-gray-800 dark:text-gray-200">AI Systems &amp; Full-Stack Development</span>.
       </p>
 
       {/* MOBILE VIEW (Restored original vertical stacked list) */}

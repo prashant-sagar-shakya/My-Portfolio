@@ -11,17 +11,18 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains" });
 
 export const metadata = {
-    title: "Prashant Sagar Shakya | AI/ML Engineer & Full-Stack Developer",
+    title: "Prashant Sagar Shakya | AI Software Engineer & Full-Stack Developer",
     description:
-        "Portfolio of Prashant Sagar Shakya, an AI/ML Engineer, Full-Stack Developer, and Competitive Programmer building intelligent, scalable systems.",
+        "Portfolio of Prashant Sagar Shakya, an AI Software Engineer and Full-Stack Developer building scalable LLM applications, RAG pipelines, multi-agent workflows, and backend systems.",
     keywords: [
-        "AI/ML Engineer", "Machine Learning", "Full-Stack Developer", "React", "Next.js", 
-        "Competitive Programming", "Prashant Sagar Shakya", "Portfolio"
+        "AI Software Engineer", "Python Developer", "LLM Applications", "Agentic AI",
+        "RAG", "LangGraph", "FastAPI", "Full-Stack Developer", "Next.js", "PostgreSQL",
+        "Prashant Sagar Shakya", "Portfolio"
     ],
     authors: [{ name: "Prashant Sagar Shakya" }],
     openGraph: {
-        title: "Prashant Sagar Shakya — Full Stack Developer & AI Engineer",
-        description: "Building scalable web apps, secure smart contracts, and intelligent AI systems.",
+        title: "Prashant Sagar Shakya — AI Software Engineer & Full-Stack Developer",
+        description: "Building scalable full-stack applications, LLM products, RAG pipelines, and multi-agent workflows.",
         type: "website",
     },
 };

@@ -121,28 +121,28 @@ export default function About() {
             <p className="text-[1.75rem] sm:text-[2.25rem] leading-snug text-gray-900 dark:text-white font-extrabold tracking-tight">
               <AnimatedText text="I engineer " />
               <AnimatedText
-                text="autonomous intelligence"
+                text="scalable full-stack & AI systems"
                 className="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-neon-violet"
               />
-              <AnimatedText text=" and ship it to the edge." />
+              <AnimatedText text=" built for production." />
             </p>
 
             <p className="text-xl sm:text-[1.35rem] leading-relaxed">
               <AnimatedText text="A " />
               <AnimatedText
-                text="Computer Science Engineer"
+                text="Software Engineer"
                 className="font-bold text-gray-900 dark:text-white"
               />
-              <AnimatedText text=" obsessed with closing the gap between raw data and human interaction. My core engineering focus lies in architecting scalable Agentic AI workflows and deploying highly optimized machine learning models to production." />
+              <AnimatedText text=" experienced in building scalable full-stack applications, AI-powered products, and backend systems. Proficient in Python, JavaScript/TypeScript, React, Node.js, FastAPI, and PostgreSQL." />
             </p>
 
             <p className="text-lg sm:text-xl leading-relaxed">
-              <AnimatedText text="But backend intelligence is useless if it lives in a vacuum. I pair my AI architecture with elite " />
+              <AnimatedText text="Specialized in " />
               <AnimatedText
-                text="Full-Stack Web"
+                text="LLM Applications & Agentic AI"
                 className="font-bold text-emerald-600 dark:text-emerald-400"
               />
-              <AnimatedText text=" skills using React, Next.js, and Node to build seamless, breathtaking user interfaces." />
+              <AnimatedText text=", architecting RAG pipelines, semantic search, guardrails, and multi-agent workflows with LangChain and LangGraph." />
             </p>
           </motion.div>
         </motion.div>

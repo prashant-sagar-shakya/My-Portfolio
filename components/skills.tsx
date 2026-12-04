@@ -55,9 +55,9 @@ export default function Skills() {
       <SectionHeading>Technical Arsenal</SectionHeading>
       <p className="text-center text-gray-500 dark:text-gray-400 mb-16 max-w-[42rem] mx-auto text-sm sm:text-base">
         A comprehensive overview of my technical skills across{" "}
-        <span className="font-semibold text-gray-800 dark:text-gray-200">AI</span>,{" "}
-        <span className="font-semibold text-gray-800 dark:text-gray-200">Data</span>, and{" "}
-        <span className="font-semibold text-gray-800 dark:text-gray-200">Software Engineering</span>.
+        <span className="font-semibold text-gray-800 dark:text-gray-200">AI &amp; LLM Engineering</span>,{" "}
+        <span className="font-semibold text-gray-800 dark:text-gray-200">Full-Stack Systems</span>, and{" "}
+        <span className="font-semibold text-gray-800 dark:text-gray-200">Software Architecture</span>.
       </p>
 
       <motion.div
