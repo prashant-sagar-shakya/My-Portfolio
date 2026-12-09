@@ -110,6 +110,36 @@ export const projectsData = [
         projectUrl: "https://code-sage-ai-lake.vercel.app/",
     },
     {
+        title: "Plura",
+        category: "SaaS Website Builder",
+        description:
+            "A multi-tenant SaaS agency platform built with Next.js, TypeScript, Prisma, MySQL, and Stripe Connect. Features a drag-and-drop funnel & website builder with custom subdomains, Kanban CRM pipelines, Clerk RBAC, and subscription billing.",
+        tags: ["Next.js", "TypeScript", "Prisma", "MySQL", "Stripe Connect", "Clerk", "Tailwind CSS"],
+        imageUrl: "/Plura.png",
+        githubUrl: "https://github.com/prashant-sagar-shakya/Plura",
+        projectUrl: null,
+    },
+    {
+        title: "EcomEdge",
+        category: "MERN E-Commerce",
+        description:
+            "A full-featured MERN e-commerce platform built with React, Redux Toolkit, Node.js, Express, and MongoDB. Includes JWT authentication, product reviews, shopping cart, PayPal checkout, and an admin analytics dashboard with ApexCharts.",
+        tags: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB", "PayPal", "Tailwind CSS"],
+        imageUrl: "/EcomEdge.png",
+        githubUrl: "https://github.com/prashant-sagar-shakya/EcomEdge",
+        projectUrl: null,
+    },
+    {
+        title: "Krypt",
+        category: "Web3 & Blockchain",
+        description:
+            "A Web3.0 Ethereum DApp built with React, Vite, Solidity, Hardhat, and Ethers.js. Connects MetaMask wallets to execute on-chain ETH transfers via smart contracts while pairing each immutable transaction with custom messages and Giphy GIFs.",
+        tags: ["React", "Solidity", "Ethers.js", "Hardhat", "Web3", "Tailwind CSS"],
+        imageUrl: "/Krypt.png",
+        githubUrl: "https://github.com/prashant-sagar-shakya/Krypt",
+        projectUrl: "https://krypt-tan.vercel.app/",
+    },
+    {
         title: "TutorialHub",
         category: "AI SaaS",
         description:
