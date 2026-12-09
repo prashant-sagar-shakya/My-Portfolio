@@ -33,7 +33,7 @@ export const links = [
 export const experiencesData = [
     {
         title: "Ezwiiz Frontier Systems — Full Stack Developer",
-        location: "Noida, India",
+        location: "Hyderabad, India",
         description: [
             "Developed and maintained EzoHR, a production HRMS platform serving approximately 150 businesses.",
             "Implemented full-stack features and optimized REST APIs and PostgreSQL queries, improving HR workflow efficiency.",
